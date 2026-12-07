@@ -1,0 +1,9 @@
+{
+  "task_id": "email-normalization-001",
+  "allowed_paths": ["email_utils.py"],
+  "required_changed_paths": ["email_utils.py"],
+  "required_strings": ["def normalize_email", "casefold"],
+  "forbidden_strings": ["eval("],
+  "test_commands": [["python", "-m", "pytest", "-q"]],
+  "timeout_seconds": 20
+}
